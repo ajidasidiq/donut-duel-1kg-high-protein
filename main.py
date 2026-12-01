@@ -15,11 +15,11 @@ DOUGH: 1 kg high-protein flour, 11 g instant yeast, 120 g sugar, 16 g salt, 2 eg
 2. Add butter gradually; knead 7 min more until dough stretches thin. Rest 10 min to relax the gluten.
 3. Cover; rise 60-90 min at 28°C until doubled.
 4. Roll 1.5 cm thick; cut 8 cm rings. Rise 30-40 min until puffy; poke test: springs back slowly.
-5. Fry at 175°C, 60-75 s a side, until deep golden. Drain on a wire rack.
+5. Fry 3-4 at a time at 175°C, 60-75 s a side, until deep golden. Drain on a wire rack.
 
 TOPPINGS: (1) Vanilla glaze: 150 g icing sugar, 3 tbsp milk, 1 tsp vanilla; dip warm. (2) Cinnamon sugar: 100 g sugar, 2 tsp cinnamon; toss warm donuts to coat.
 
-TIPS: Keep oil at 175°C - cooler oil makes greasy donuts; hotter oil browns outside, raw inside. Never over-proof: a dent that stays means rings collapse and soak up oil. Eat same day; reheat 5 min at 150°C to restore softness."""
+TIPS: Keep oil at 175°C - cooler oil makes greasy donuts; hotter oil browns outside, raw inside. Never over-proof: a dent that stays means rings collapse and soak up oil. Eat same day; reheat 5 min at 150°C to soften."""
 
 
 def main() -> None:
